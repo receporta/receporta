@@ -1,52 +1,47 @@
-# Hi there, I'm Recep Orta 👋
+<div align="center">
 
-### 🚀 End-to-End Software Engineer | C# / .NET Core / Microservices & React Specialist | Database Architecture & RESTful APIs
+  <!-- Dynamic Header / Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,12,30&height=220&section=header&text=Recep%20Orta&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Header" />
 
-I build scalable, high-performance web applications, robust backend microservices, and modern user interfaces.
+  <h1>⚡ End-to-End Software Engineer</h1>
 
----
+  <p><b>C# / .NET Core / Microservices Specialist & React Architect</b></p>
 
-### 💻 Core Tech Stack
+  <p>
+    <code>High-Performance Backends</code> • 
+    <code>Microservices</code> • 
+    <code>Database Architecture</code> • 
+    <code>Modern Frontends</code>
+  </p>
 
-**Backend & Architecture**
-[![My Skills](https://skillicons.dev/icons?i=dotnet,cs,docker,postgres,mssql,redis)](https://skillicons.dev)
+  <br />
 
-**Frontend & Mobile**
-[![My Skills](https://skillicons.dev/icons?i=react,ts,js,tailwind,redux,html,css)](https://skillicons.dev)
-
-**Tools & DevOps**
-[![My Skills](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,iis)](https://skillicons.dev)
-
----
-
-### 🛠️ Technical Specializations
-
-- ⚡ **Backend & Microservices:** ASP.NET Core API, LINQ, Dapper, EF Core, Microservice Architecture, Controller-Service-Repository Pattern, IIS Hosting.
-- 🎨 **Frontend Development:** React (Vite), Tailwind CSS, shadcn/ui, State Management (Redux / Zustand), Framer Motion, Axios.
-- 🗄️ **Database Architecture:** MS SQL Server, Database Design, Stored Procedures, Optimization, REST API Integrations.
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=receporta&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=receporta&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=receporta&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-### 📬 Connect with Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/receporta" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <!-- Social Badges -->
+  <a href="https://linkedin.com/in/receporta">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:eposta@adresiniz.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-</p>
+  <a href="https://github.com/receporta">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+
+</div>
+
+<br />
+
+---
+
+### 🚀 About Me
+
+> Highly focused **End-to-End Software Engineer** specialized in designing distributed microservice architectures with **.NET Core**, building optimized relational & NoSQL databases, and crafting ultra-responsive web interfaces with **React**.
+
+```json
+{
+  "name": "Recep Orta",
+  "role": "End-to-End Software Engineer",
+  "core_stack": ["C#", ".NET Core", "React", "MS SQL Server", "Microservices"],
+  "architecture": ["Clean Architecture", "Repository Pattern", "RESTful APIs", "CQRS"],
+  "focus": "Building scalable, maintainable, and robust enterprise solutions"
+}

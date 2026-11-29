@@ -6,15 +6,6 @@
 
 <br/><br/>
 
-<a href="https://receporta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-receporta.vercel.app-15202b?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://linkedin.com/in/recep-orta/"><img src="https://img.shields.io/badge/LinkedIn-recep--orta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://medium.com/@recpoy.orta"><img src="https://img.shields.io/badge/Medium-Yazılar-15202b?style=for-the-badge&logo=medium&logoColor=white" /></a>
-<a href="mailto:recpoy.orta@gmail.com"><img src="https://img.shields.io/badge/Email-recpoy.orta@gmail.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-<img src="https://komarev.com/ghpvc/?username=receporta&label=PROFILE%20VIEWS&color=0ea5e9&style=flat-square&abbreviated=true" />
-
-</div>
-
 <div align="center">
 
 <picture>
@@ -22,6 +13,15 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/receporta/receporta/output/github-snake.svg" />
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/receporta/receporta/output/github-snake-dark.svg" width="100%" />
 </picture>
+
+</div>
+
+<a href="https://receporta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-receporta.vercel.app-15202b?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://linkedin.com/in/recep-orta/"><img src="https://img.shields.io/badge/LinkedIn-recep--orta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://medium.com/@recpoy.orta"><img src="https://img.shields.io/badge/Medium-Yazılar-15202b?style=for-the-badge&logo=medium&logoColor=white" /></a>
+<a href="mailto:recpoy.orta@gmail.com"><img src="https://img.shields.io/badge/Email-recpoy.orta@gmail.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=receporta&label=PROFILE%20VIEWS&color=0ea5e9&style=flat-square&abbreviated=true" />
 
 </div>
 

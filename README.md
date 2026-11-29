@@ -14,6 +14,8 @@
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/receporta/receporta/output/github-snake-dark.svg" width="100%" />
 </picture>
 
+<br/><br/>
+
 </div>
 
 <a href="https://receporta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-receporta.vercel.app-15202b?style=for-the-badge&logo=vercel&logoColor=white" /></a>

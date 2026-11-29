@@ -1,33 +1,35 @@
+<!-- ═══════════════════════════  HERO  ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=Recep%20Orta&fontSize=70&fontColor=ffffff&fontAlignY=40&desc=End-to-End%20Software%20Engineer&descSize=22&descAlignY=62&animation=twinkling" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0d1117,40:1a1033,75:ff2e97,100:00f5ff&height=220&section=header&text=RECEP%20ORTA&fontSize=64&fontColor=ffffff&fontAlign=32&fontAlignY=38&rotate=-6&desc=%3C%2F%3E%20End-to-End%20Software%20Engineer&descSize=18&descAlign=32&descAlignY=58&animation=fadeIn" width="100%" alt="Recep Orta" />
 
-<a href="https://github.com/receporta">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+scalable+microservices+with+.NET+Core;Crafting+blazing-fast+UIs+with+React;Designing+robust+database+architectures;Clean+Architecture+%7C+CQRS+%7C+REST+APIs" alt="Typing SVG" />
-</a>
+<!-- 💻 Terminal açılış sahnesi -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2600&pause=1400&color=00F5FF&vCenter=true&multiline=true&repeat=true&width=620&height=150&lines=%24+ssh+guest%40receporta.dev;%3E+Establishing+secure+connection...+%E2%9C%93;%3E+Access+granted.+Welcome%2C+visitor+%F0%9F%91%8B;%24+cat+mission.txt;%3E+I+turn+complex+business+problems+into+clean+code." alt="Terminal" />
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/-C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-<img src="https://img.shields.io/badge/-.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/-React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/-SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-<img src="https://img.shields.io/badge/-Microservices-FF6F00?style=for-the-badge&logo=docker&logoColor=white" />
-
-<br/><br/>
-
-<a href="https://linkedin.com/in/receporta"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/receporta"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
-<a href="mailto:eposta@adresiniz.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=receporta&label=Profile%20Views&color=7c3aed&style=flat-square" />
-
-</div>
+<!-- ⚡ Neon rol döngüsü -->
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2500&pause=700&color=FF2E97&center=true&vCenter=true&width=700&height=50&lines=.NET+CORE+%E2%80%A2+MICROSERVICES;REACT+%E2%80%A2+TYPESCRIPT;SQL+SERVER+%E2%80%A2+MONGODB+%E2%80%A2+REDIS;CLEAN+ARCHITECTURE+%E2%80%A2+CQRS" alt="Roles" />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=3" width="100%" />
+<!-- 🟢 Durum panosu -->
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00f5ff?style=for-the-badge&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/MODE-BUILDING_SCALABLE_SYSTEMS-ff2e97?style=for-the-badge&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/COFFEE-%E2%98%95_100%25-ffd166?style=for-the-badge&labelColor=0d1117" />
 
-## 👨‍💻 About Me
+<br/><br/>
+
+<!-- 🔗 Bağlantılar -->
+<a href="https://linkedin.com/in/receporta"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00f5ff" /></a>
+<a href="https://github.com/receporta"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ff2e97" /></a>
+<a href="mailto:eposta@adresiniz.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00f5ff" /></a>
+<img src="https://komarev.com/ghpvc/?username=receporta&label=VISITORS&color=ff2e97&style=for-the-badge&abbreviated=true" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:ff2e97,100:00f5ff&height=2" width="100%" />
+
+<!-- ═══════════════════════════  ABOUT  ═══════════════════════════ -->
+## `> whoami`
 
 ```csharp
 public class RecepOrta : ISoftwareEngineer
@@ -42,9 +44,8 @@ public class RecepOrta : ISoftwareEngineer
 }
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=3" width="100%" />
-
-## 🛠️ Tech Stack
+<!-- ═══════════════════════════  STACK  ═══════════════════════════ -->
+## `> ls ./tech-stack`
 
 <div align="center">
 
@@ -54,16 +55,15 @@ public class RecepOrta : ISoftwareEngineer
 
 | Layer | Technologies |
 |:-----:|:-------------|
-| 🧠 **Backend** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square&logo=nuget&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) |
-| 🎨 **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
-| 🗄️ **Database** | ![SQL Server](https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
-| ⚙️ **DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white) |
+| 🧠 **Backend** | ![C#](https://img.shields.io/badge/C%23-0d1117?style=flat-square&logo=csharp&logoColor=00f5ff) ![.NET](https://img.shields.io/badge/.NET%20Core-0d1117?style=flat-square&logo=dotnet&logoColor=00f5ff) ![EF Core](https://img.shields.io/badge/EF%20Core-0d1117?style=flat-square&logo=nuget&logoColor=00f5ff) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-0d1117?style=flat-square&logo=rabbitmq&logoColor=00f5ff) |
+| 🎨 **Frontend** | ![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=ff2e97) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=ff2e97) ![Tailwind](https://img.shields.io/badge/Tailwind-0d1117?style=flat-square&logo=tailwindcss&logoColor=ff2e97) |
+| 🗄️ **Database** | ![SQL Server](https://img.shields.io/badge/MS%20SQL%20Server-0d1117?style=flat-square&logo=microsoftsqlserver&logoColor=00f5ff) ![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=00f5ff) ![Redis](https://img.shields.io/badge/Redis-0d1117?style=flat-square&logo=redis&logoColor=00f5ff) |
+| ⚙️ **DevOps** | ![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=ff2e97) ![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=ff2e97) ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0d1117?style=flat-square&logo=azuredevops&logoColor=ff2e97) |
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=3" width="100%" />
-
-## 🏗️ Architecture & Principles
+<!-- ═══════════════════════════  ARCHITECTURE  ═══════════════════════════ -->
+## `> cat architecture.md`
 
 ```mermaid
 flowchart LR
@@ -82,87 +82,48 @@ flowchart LR
 - 📚 **Repository Pattern**: decoupled data access
 - 🌐 **RESTful APIs**: consistent, versioned, well-documented endpoints
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=3" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:ff2e97,100:00f5ff&height=2" width="100%" />
 
-## 🟩 Contribution Engine
+<!-- ═══════════════════════════  CONTRIBUTIONS  ═══════════════════════════ -->
+## `> ./run contribution-engine`
 
 <div align="center">
 
-<!-- ⏳ Yükleme ekranı efekti -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2200&pause=600&color=A78BFA&center=true&vCenter=true&width=720&height=40&lines=%3E+Booting+contribution+engine...;%5B%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%5D+30%25+Fetching+commits...;%5B%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%5D+60%25+Rendering+heatmap...;%5B%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B1%E2%96%B1%5D+85%25+Releasing+the+snake...;%5B%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%5D+100%25+740%2B+contributions+loaded+%E2%9C%93" alt="Loading" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2200&pause=600&color=00F5FF&center=true&vCenter=true&width=720&height=40&lines=%3E+Booting+contribution+engine...;%5B%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%5D+30%25+Fetching+commits...;%5B%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%5D+60%25+Rendering+heatmap...;%5B%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B1%E2%96%B1%5D+85%25+Releasing+the+snake...;%5B%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%5D+100%25+740%2B+contributions+loaded+%E2%9C%93" alt="Loading" />
 
 <br/>
 
-<!-- 🐍 Katkı grafiğini yiyen yılan (GitHub Action ile üretilir) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/receporta/receporta/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/receporta/receporta/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/receporta/receporta/output/github-snake-dark.svg" width="100%" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/receporta/receporta/output/github-snake-dark.svg" width="100%" />
 </picture>
 
 <br/><br/>
 
-<!-- 🌃 3D dönen katkı şehri (GitHub Action ile üretilir) -->
 <img src="https://raw.githubusercontent.com/receporta/receporta/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contributions" width="100%" />
 
 <br/><br/>
 
-<!-- 📈 Aktivite grafiği -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=receporta&bg_color=0f0c29&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&hide_border=true&custom_title=Contribution%20Pulse" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=receporta&bg_color=0d1117&color=00f5ff&line=ff2e97&point=ffffff&area=true&area_color=ff2e97&hide_border=true&custom_title=Contribution%20Pulse" width="100%" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=3" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:ff2e97,100:00f5ff&height=2" width="100%" />
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=receporta&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa&icon_color=a78bfa&include_all_commits=true&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=receporta&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=receporta&theme=tokyonight&hide_border=true&background=0f0c29&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=3" width="100%" />
-
-## 🏆 Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=receporta&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" />
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=3" width="100%" />
-
-## 📌 Featured Projects
-
-<!-- Repo adlarını kendi projelerinle değiştir -->
-<div align="center">
-
-<a href="https://github.com/receporta/proje-1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=receporta&repo=proje-1&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa" /></a>
-<a href="https://github.com/receporta/proje-2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=receporta&repo=proje-2&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa" /></a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7c3aed,100:0f0c29&height=3" width="100%" />
-
-## 🎯 Currently
+<!-- ═══════════════════════════  CURRENTLY  ═══════════════════════════ -->
+## `> tail -f now.log`
 
 - 🔭 Working on distributed microservice systems with **.NET Core**
 - 🌱 Deepening knowledge in **event-driven architecture** and **cloud-native** patterns
 - 💬 Ask me about **C#, .NET, React, SQL Server, Microservices**
 - ⚡ Fun fact: I love turning complex business problems into clean code
 
+<!-- ═══════════════════════════  FOOTER  ═══════════════════════════ -->
 <div align="center">
 
-### 🤝 Let's Connect
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=FF2E97&center=true&vCenter=true&width=500&lines=%24+exit;%3E+Thanks+for+visiting.+Let's+build+something+great+%F0%9F%9A%80" alt="Exit" />
 
-<a href="https://linkedin.com/in/receporta"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:eposta@adresiniz.com"><img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=twinkling" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5ff,50:ff2e97,100:0d1117&height=120&section=footer&animation=twinkling" width="100%" alt="Footer" />
 
 </div>

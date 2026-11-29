@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Recep Orta — Full Stack Developer">
+  <title>Recep Orta — Full Stack Developer</title>
+  <style>
+    text{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+    .f{opacity:0;animation:fu 1.1s cubic-bezier(.22,1,.36,1) forwards}
+    @keyframes fu{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+    .d0{animation-delay:.1s}.d1{animation-delay:1.1s}.d2{animation-delay:1.3s}.d3{animation-delay:1.5s}.d4{animation-delay:1.7s}.d5{animation-delay:2.1s}.d6{animation-delay:.9s}
+    .halo{transform-box:fill-box;transform-origin:center;animation:halo 1.8s ease-out infinite}
+    @keyframes halo{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(2.8)}}
+    .tw{animation:tw 3.2s ease-in-out infinite}
+    @keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+    .nav{font-size:12px;letter-spacing:3px;fill:#5b7083;font-weight:600}
+    .pill{font-size:13px;font-weight:600;fill:#15202b}
+    .cap{font-size:11px;letter-spacing:2.6px;font-weight:700;fill:#33475b}
+  </style>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f7fb"/>
+      <stop offset="1" stop-color="#dde7f1"/>
+    </linearGradient>
+    <radialGradient id="blobA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7dd3fc" stop-opacity=".75"/>
+      <stop offset=".55" stop-color="#a5f3fc" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#e6edf5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blobB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#99f6e4" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#e6edf5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e3a5f"/>
+      <stop offset="1" stop-color="#0f1c2b"/>
+    </linearGradient>
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="-420" y1="0" x2="-120" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#e0f7ff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1750 0;1750 0" keyTimes="0;.6;1" dur="5s" begin="1.8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="560" rx="28"/></clipPath>
+    <clipPath id="reveal">
+      <rect x="0" y="120" width="0" height="170">
+        <animate attributeName="width" from="0" to="1200" dur="1.5s" begin=".35s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".22 1 .36 1"/>
+      </rect>
+    </clipPath>
+    <path id="orbit" d="M 80,300 a 520,165 0 1,1 1040,0 a 520,165 0 1,1 -1040,0"/>
+    <path id="ring" d="M 760,-320 a 440,440 0 1,1 0,880 a 440,440 0 1,1 0,-880"/>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="560" fill="url(#bg)"/>
+
+    <!-- glowing blobs -->
+    <circle cx="600" cy="290" r="300" fill="url(#blobA)">
+      <animate attributeName="r" values="270;330;270" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="560;660;560" dur="13s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="820" cy="360" r="200" fill="url(#blobB)">
+      <animate attributeName="cy" values="380;300;380" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="860;760;860" dur="15s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- big rotating ring -->
+    <g opacity=".7">
+      <circle cx="760" cy="120" r="440" fill="none" stroke="#b3c4d6" stroke-width="1.2" stroke-dasharray="2 9">
+        <animateTransform attributeName="transform" type="rotate" from="0 760 120" to="360 760 120" dur="80s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="4" fill="#0ea5e9">
+        <animateMotion dur="22s" repeatCount="indefinite"><mpath href="#ring" xlink:href="#ring"/></animateMotion>
+      </circle>
+    </g>
+
+    <!-- twinkles -->
+    <g fill="#0ea5e9">
+      <circle class="tw" cx="140" cy="140" r="2" style="animation-delay:.2s"/>
+      <circle class="tw" cx="1040" cy="110" r="2.5" style="animation-delay:1.1s"/>
+      <circle class="tw" cx="980" cy="470" r="2" style="animation-delay:2s"/>
+      <circle class="tw" cx="230" cy="430" r="2.5" style="animation-delay:.7s"/>
+      <circle class="tw" cx="430" cy="120" r="1.8" style="animation-delay:1.6s"/>
+      <circle class="tw" cx="770" cy="150" r="1.8" style="animation-delay:2.6s"/>
+      <circle class="tw" cx="1120" cy="300" r="2" style="animation-delay:.4s"/>
+      <circle class="tw" cx="70" cy="330" r="2" style="animation-delay:2.3s"/>
+    </g>
+
+    <!-- orbit + travelling tech labels -->
+    <g transform="rotate(-7 600 300)">
+      <use href="#orbit" xlink:href="#orbit" fill="none" stroke="#a9bccf" stroke-width="1.3"/>
+      <ellipse cx="600" cy="300" rx="430" ry="120" fill="none" stroke="#c6d4e2" stroke-width="1" stroke-dasharray="1 7" transform="rotate(14 600 300)"/>
+
+      <g class="f d6">
+        <g><rect x="-45" y="-15" width="90" height="30" rx="15" fill="#fff" fill-opacity=".92" stroke="#c7d5e3"/><text y="5" text-anchor="middle" class="pill">React.js</text>
+          <animateMotion dur="32s" begin="0s" repeatCount="indefinite"><mpath href="#orbit" xlink:href="#orbit"/></animateMotion></g>
+        <g><rect x="-41" y="-15" width="82" height="30" rx="15" fill="#fff" fill-opacity=".92" stroke="#c7d5e3"/><text y="5" text-anchor="middle" class="pill">Next.js</text>
+          <animateMotion dur="32s" begin="-4s" repeatCount="indefinite"><mpath href="#orbit" xlink:href="#orbit"/></animateMotion></g>
+        <g><rect x="-24" y="-15" width="48" height="30" rx="15" fill="#15202b" stroke="#15202b"/><text y="5" text-anchor="middle" class="pill" fill="#fff" style="fill:#fff">C#</text>
+          <animateMotion dur="32s" begin="-8s" repeatCount="indefinite"><mpath href="#orbit" xlink:href="#orbit"/></animateMotion></g>
+        <g><rect x="-61" y="-15" width="122" height="30" rx="15" fill="#fff" fill-opacity=".92" stroke="#c7d5e3"/><text y="5" text-anchor="middle" class="pill">ASP.NET Core</text>
+          <animateMotion dur="32s" begin="-12s" repeatCount="indefinite"><mpath href="#orbit" xlink:href="#orbit"/></animateMotion></g>
+        <g><rect x="-53" y="-15" width="106" height="30" rx="15" fill="#fff" fill-opacity=".92" stroke="#c7d5e3"/><text y="5" text-anchor="middle" class="pill">TypeScript</text>
+          <animateMotion dur="32s" begin="-16s" repeatCount="indefinite"><mpath href="#orbit" xlink:href="#orbit"/></animateMotion></g>
+        <g><rect x="-65" y="-15" width="130" height="30" rx="15" fill="#0ea5e9" stroke="#0ea5e9"/><text y="5" text-anchor="middle" class="pill" style="fill:#fff">MS SQL Server</text>
+          <animateMotion dur="32s" begin="-20s" repeatCount="indefinite"><mpath href="#orbit" xlink:href="#orbit"/></animateMotion></g>
+        <g><rect x="-61" y="-15" width="122" height="30" rx="15" fill="#fff" fill-opacity=".92" stroke="#c7d5e3"/><text y="5" text-anchor="middle" class="pill">Tailwind CSS</text>
+          <animateMotion dur="32s" begin="-24s" repeatCount="indefinite"><mpath href="#orbit" xlink:href="#orbit"/></animateMotion></g>
+        <g><rect x="-76" y="-15" width="152" height="30" rx="15" fill="#fff" fill-opacity=".92" stroke="#c7d5e3"/><text y="5" text-anchor="middle" class="pill">Entity Framework</text>
+          <animateMotion dur="32s" begin="-28s" repeatCount="indefinite"><mpath href="#orbit" xlink:href="#orbit"/></animateMotion></g>
+      </g>
+    </g>
+
+    <!-- navbar -->
+    <g class="f d0">
+      <rect x="24" y="22" width="1152" height="60" rx="30" fill="#ffffff" fill-opacity=".55" stroke="#d3dee9"/>
+      <circle cx="58" cy="52" r="20" fill="#fff" stroke="#15202b" stroke-width="1.6"/>
+      <text x="58" y="57" text-anchor="middle" font-size="14" font-weight="800" fill="#15202b" letter-spacing="-.5">RO</text>
+      <text x="966" y="57" text-anchor="end" class="nav">ABOUT</text><text x="1046" y="57" text-anchor="end" class="nav">WORK</text><text x="1150" y="57" text-anchor="end" class="nav">CONTACT</text>
+    </g>
+
+    <!-- name -->
+    <g clip-path="url(#reveal)">
+      <text x="600" y="262" text-anchor="middle" font-size="128" font-weight="800" letter-spacing="-3" fill="url(#ink)">RECEP ORTA</text>
+      <text x="600" y="262" text-anchor="middle" font-size="128" font-weight="800" letter-spacing="-3" fill="url(#shine)">RECEP ORTA</text>
+    </g>
+    <rect x="600" y="280" width="0" height="2" fill="url(#line)">
+      <animate attributeName="width" from="0" to="520" dur="1.2s" begin="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".22 1 .36 1"/>
+      <animate attributeName="x" from="600" to="340" dur="1.2s" begin="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".22 1 .36 1"/>
+    </rect>
+
+    <!-- location pill -->
+    <g class="f d1">
+      <rect x="446" y="298" width="308" height="30" rx="15" fill="#fff" fill-opacity=".85" stroke="#cbd8e5"/>
+      <circle class="halo" cx="466" cy="313" r="4" fill="#22c55e"/>
+      <circle cx="466" cy="313" r="4" fill="#22c55e"/>
+      <text x="478" y="317" class="cap">İSTANBUL (ASYA), SANCAKTEPE</text>
+    </g>
+
+    <text class="f d2" x="600" y="368" text-anchor="middle" font-size="24" font-weight="700" fill="#15202b">Full Stack Developer</text>
+    <text class="f d3" x="600" y="396" text-anchor="middle" font-size="13" font-weight="600" letter-spacing="4" fill="#0369a1">REACT  ·  ASP.NET CORE  ·  NEXT.JS</text>
+    <text class="f d4" x="600" y="430" text-anchor="middle" font-size="16" fill="#5b7083">Modern web uygulamaları — arayüzden API’ye uçtan uca.</text>
+
+    <!-- bottom bar -->
+    <g class="f d5">
+      <rect x="36" y="498" width="290" height="34" rx="17" fill="#15202b"/>
+      <circle class="halo" cx="58" cy="515" r="4" fill="#4ade80"/>
+      <circle cx="58" cy="515" r="4" fill="#4ade80"/>
+      <text x="72" y="519" class="cap" style="fill:#e6edf5">OPEN TO NEW OPPORTUNITIES</text>
+
+      <text x="600" y="512" text-anchor="middle" font-size="10" letter-spacing="4" font-weight="700" fill="#5b7083">SCROLL</text>
+      <line x1="600" y1="520" x2="600" y2="546" stroke="#9fb3c8" stroke-width="1.4"/>
+      <circle cx="600" cy="520" r="2.6" fill="#0ea5e9">
+        <animate attributeName="cy" values="520;546;520" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+
+      <text x="1164" y="519" text-anchor="end" class="cap">4+ YEARS  ·  9 SHIPPED PROJECTS</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="559" rx="28" fill="none" stroke="#c9d6e3"/>
+</svg>

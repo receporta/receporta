@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Let's work together">
+  <style>
+    text{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:800;font-size:30px}
+  </style>
+  <defs><clipPath id="c"><rect width="1200" height="120" rx="20"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="120" fill="#15202b"/>
+    <g>
+      <text x="0" y="48" fill="#e6edf5" textLength="1200" lengthAdjust="spacingAndGlyphs">LET’S WORK TOGETHER — LET’S WORK TOGETHER — LET’S WORK TOGETHER — </text>
+      <text x="1200" y="48" fill="#e6edf5" textLength="1200" lengthAdjust="spacingAndGlyphs">LET’S WORK TOGETHER — LET’S WORK TOGETHER — LET’S WORK TOGETHER — </text>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="20s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <text x="0" y="96" fill="none" stroke="#38bdf8" stroke-width="1.1" textLength="1200" lengthAdjust="spacingAndGlyphs">LET’S WORK TOGETHER — LET’S WORK TOGETHER — LET’S WORK TOGETHER — </text>
+      <text x="-1200" y="96" fill="none" stroke="#38bdf8" stroke-width="1.1" textLength="1200" lengthAdjust="spacingAndGlyphs">LET’S WORK TOGETHER — LET’S WORK TOGETHER — LET’S WORK TOGETHER — </text>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="1200 0" dur="24s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>

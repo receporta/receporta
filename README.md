@@ -4,8 +4,6 @@
   <img src="./hero.svg" width="100%" alt="Recep Orta — Full Stack Developer" />
 </a>
 
-<br/><br/>
-
 <div align="center">
 
 <picture>

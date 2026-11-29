@@ -11,7 +11,7 @@
 <a href="https://medium.com/@recpoy.orta"><img src="https://img.shields.io/badge/Medium-Yazılar-15202b?style=for-the-badge&logo=medium&logoColor=white" /></a>
 <a href="mailto:recpoy.orta@gmail.com"><img src="https://img.shields.io/badge/Email-recpoy.orta@gmail.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=receportagit&label=PROFILE%20VIEWS&color=0ea5e9&style=flat-square&abbreviated=true" />
+<img src="https://komarev.com/ghpvc/?username=receporta&label=PROFILE%20VIEWS&color=0ea5e9&style=flat-square&abbreviated=true" />
 
 </div>
 
@@ -78,9 +78,9 @@ AI tools are a built-in part of my workflow: I use them to speed up bug hunting,
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/receportagit/receportagit/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/receportagit/receportagit/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/receportagit/receportagit/output/github-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/receporta/receporta/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/receporta/receporta/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/receporta/receporta/output/github-snake-dark.svg" width="100%" />
 </picture>
 
 <br/><br/>
@@ -89,7 +89,7 @@ AI tools are a built-in part of my workflow: I use them to speed up bug hunting,
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=receportagit&bg_color=eef3f9&color=15202b&line=0ea5e9&point=0369a1&area=true&area_color=7dd3fc&hide_border=true&radius=16&custom_title=Contribution%20Pulse" width="100%" />
+<img src="./profile-3d-contrib/profile-season-animate.svg" alt="3D Contributions — Seasons" width="100%" />
 
 </div>
 

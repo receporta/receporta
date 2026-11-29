@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://receporta.vercel.app/">
-  <img src="./assets/hero.svg" width="100%" alt="Recep Orta — Full Stack Developer" />
+  <img src="./hero.svg" width="100%" alt="Recep Orta — Full Stack Developer" />
 </a>
 
 <br/><br/>
@@ -99,7 +99,7 @@ AI tools are a built-in part of my workflow: I use them to speed up bug hunting,
 
 <div align="center">
 
-<img src="./assets/marquee.svg" width="100%" alt="Let's work together" />
+<img src="./marquee.svg" width="100%" alt="Let's work together" />
 
 <h3>Birlikte bir şeyler inşa edelim.</h3>
 

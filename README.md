@@ -15,6 +15,16 @@
 
 </div>
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/receporta/receporta/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/receporta/receporta/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/receporta/receporta/output/github-snake-dark.svg" width="100%" />
+</picture>
+
+</div>
+
 <br/>
 
 ## ◍ About
@@ -66,32 +76,6 @@ AI tools are a built-in part of my workflow: I use them to speed up bug hunting,
 | `07` | [**Eya Bütün İK**](https://www.eyahr.com/) | Full HR suite — payroll, incentives, leave, e-personnel files, digital signature | `React` `ASP.NET Core` |
 | `08` | **Eren Parakente E-Commerce** | Token-auth B2B e-commerce with country / city / dealer user structure | `React` `ASP.NET Core` `B2B` |
 | `09` | [**koddiv-dyn-table**](https://www.npmjs.com/package/koddiv-dyn-table) | npm package — dynamic React data table with sorting, filtering, paging, virtual list | `React` `TypeScript` `npm` |
-
-<br/>
-
-## ◍ Contributions
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2200&pause=600&color=0EA5E9&center=true&vCenter=true&width=720&height=40&lines=%3E+Booting+contribution+engine...;%5B%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%5D+30%25+Fetching+commits...;%5B%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1%5D+60%25+Rendering+heatmap...;%5B%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B1%E2%96%B1%5D+85%25+Releasing+the+snake...;%5B%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%5D+100%25+740%2B+contributions+loaded+%E2%9C%93" alt="Loading" />
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/receporta/receporta/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/receporta/receporta/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/receporta/receporta/output/github-snake-dark.svg" width="100%" />
-</picture>
-
-<br/><br/>
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contributions" width="100%" />
-
-<br/><br/>
-
-<img src="./profile-3d-contrib/profile-season-animate.svg" alt="3D Contributions — Seasons" width="100%" />
-
-</div>
 
 <br/>
 
